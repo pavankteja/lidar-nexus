@@ -1,0 +1,30 @@
+{
+  "scene": "kitti_0009",
+  "n_frames": 443,
+  "detector": "tensorrt+cluster-rear",
+  "critical_s": 1.5,
+  "warning_s": 3.5,
+  "default_lateral_spread_mps": 0.6,
+  "by_lateral_spread_mps": {
+    "0.0": {
+      "critical_frames": 0.061,
+      "warning_only_frames": 0.135
+    },
+    "0.4": {
+      "critical_frames": 0.102,
+      "warning_only_frames": 0.402
+    },
+    "0.6": {
+      "critical_frames": 0.165,
+      "warning_only_frames": 0.442
+    },
+    "0.8": {
+      "critical_frames": 0.323,
+      "warning_only_frames": 0.341
+    },
+    "1.0": {
+      "critical_frames": 0.483,
+      "warning_only_frames": 0.21
+    }
+  }
+}

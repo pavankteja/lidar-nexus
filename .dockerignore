@@ -1,0 +1,10 @@
+.git
+.pytest_cache
+data
+logs
+models
+**/node_modules
+**/__pycache__
+*.pyd
+pipeline/cpp/build
+frontend/dist

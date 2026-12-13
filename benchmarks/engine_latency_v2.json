@@ -1,0 +1,16 @@
+{
+  "scene": "kitti_0009",
+  "n_frames": 149,
+  "what": "network forward only (pillar features in, raw head outputs out)",
+  "onnx_cuda_ms": {
+    "p50": 29.7,
+    "p95": 31.3
+  },
+  "tensorrt_fp16_ms": {
+    "p50": 13.8,
+    "p95": 15.1
+  },
+  "host_pillar_encoding_ms_p50": 28.2,
+  "speedup_p50": 0.535,
+  "machine": "Windows-11-10.0.26300-SP0"
+}

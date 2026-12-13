@@ -1,0 +1,35 @@
+{
+  "date": "2026-06-11",
+  "scenes": [
+    "kitti_0005"
+  ],
+  "detector_backends": {
+    "kitti_0005": "cluster"
+  },
+  "ground_truth": "KITTI raw tracklet annotations (velodyne frame, Van counted as car)",
+  "metric": "BEV AP, 11-point interpolation; IoU-matched (KITTI-style) and centre-distance-matched (nuScenes-style)",
+  "note": "real sensor data",
+  "per_class": {
+    "car": {
+      "AP@IoU=0.5": 0.0318,
+      "n_gt": 511,
+      "AP@IoU=0.7": 0.0039,
+      "AP@dist=1m": 0.0297,
+      "AP@dist=2m": 0.326
+    },
+    "pedestrian": {
+      "AP@IoU=0.5": 0.0909,
+      "n_gt": 21,
+      "AP@IoU=0.7": 0.0909,
+      "AP@dist=1m": 0.0911,
+      "AP@dist=2m": 0.0911
+    },
+    "cyclist": {
+      "AP@IoU=0.5": 0.0777,
+      "n_gt": 154,
+      "AP@IoU=0.7": 0.0242,
+      "AP@dist=1m": 0.1143,
+      "AP@dist=2m": 0.1143
+    }
+  }
+}

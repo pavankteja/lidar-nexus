@@ -1,0 +1,45 @@
+{
+  "date": "2026-06-11",
+  "ground_truth": "synthetic scripted actors (actor index as id)",
+  "note": "synthetic harness validation: mock detector = GT + noise (sigma=0.12m, dropout=6%, FP rate=0.35/frame); numbers characterise the tracker under controlled noise, not a learned detector",
+  "scenes": [
+    {
+      "scene": "synth_000",
+      "detector_backend": "mock",
+      "n_frames": 200,
+      "n_gt": 2400,
+      "MOTA": 0.9167,
+      "MOTP_m": 0.1059,
+      "ID_switches": 11,
+      "FP": 0,
+      "FN": 189
+    },
+    {
+      "scene": "synth_001",
+      "detector_backend": "mock",
+      "n_frames": 200,
+      "n_gt": 2200,
+      "MOTA": 0.9264,
+      "MOTP_m": 0.1015,
+      "ID_switches": 4,
+      "FP": 0,
+      "FN": 158
+    },
+    {
+      "scene": "synth_002",
+      "detector_backend": "mock",
+      "n_frames": 200,
+      "n_gt": 2600,
+      "MOTA": 0.9265,
+      "MOTP_m": 0.1012,
+      "ID_switches": 1,
+      "FP": 0,
+      "FN": 190
+    }
+  ],
+  "overall": {
+    "MOTA": 0.9232,
+    "MOTP_m": 0.1029,
+    "ID_switches_avg": 5.3
+  }
+}

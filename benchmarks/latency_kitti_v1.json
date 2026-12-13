@@ -1,0 +1,47 @@
+{
+  "date": "2026-06-11",
+  "scene": "kitti_0005",
+  "n_frames": 154,
+  "backends": {
+    "preprocess": "cpp",
+    "detector": "cluster"
+  },
+  "machine": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+    "python": "3.12.6"
+  },
+  "stages_ms": {
+    "preproc": {
+      "p50": 4.96,
+      "p95": 5.593,
+      "p99": 6.247,
+      "mean": 4.983
+    },
+    "detect": {
+      "p50": 28.91,
+      "p95": 37.984,
+      "p99": 45.748,
+      "mean": 29.474
+    },
+    "track": {
+      "p50": 5.855,
+      "p95": 7.535,
+      "p99": 9.874,
+      "mean": 5.604
+    },
+    "serialize": {
+      "p50": 3.37,
+      "p95": 3.998,
+      "p99": 4.789,
+      "mean": 3.306
+    }
+  },
+  "end_to_end_ms": {
+    "p50": 50.137,
+    "p95": 61.115,
+    "p99": 69.74,
+    "mean": 49.569
+  },
+  "throughput_fps": 20.2
+}

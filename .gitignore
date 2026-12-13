@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# C++ build
+build/
+*.so
+*.pyd
+*.dll
+*.obj
+*.exp
+*.lib
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Data & models (downloaded, not committed)
+data/
+models/
+*.onnx
+*.engine
+*.pth
+*.ckpt
+
+# Logs
+logs/*.jsonl
+logs/*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Generated evaluation artifacts (make evaluate)
+eval_output/
+
+# Local environment (copy .env.example)
+.env
+
+# Any nested frontend build output
+node_modules/
+dist/

@@ -1,0 +1,11 @@
+services:
+  backend:
+    build:
+      dockerfile: docker/backend.gpu.Dockerfile
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]

@@ -1,0 +1,47 @@
+{
+  "date": "2026-06-11",
+  "scene": "synth_000",
+  "n_frames": 200,
+  "backends": {
+    "preprocess": "cpp",
+    "detector": "mock"
+  },
+  "machine": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+    "python": "3.12.6"
+  },
+  "stages_ms": {
+    "preproc": {
+      "p50": 1.38,
+      "p95": 1.602,
+      "p99": 1.73,
+      "mean": 1.392
+    },
+    "detect": {
+      "p50": 0.64,
+      "p95": 0.85,
+      "p99": 0.97,
+      "mean": 0.65
+    },
+    "track": {
+      "p50": 1.025,
+      "p95": 1.19,
+      "p99": 1.332,
+      "mean": 1.029
+    },
+    "serialize": {
+      "p50": 0.8,
+      "p95": 1.0,
+      "p99": 1.12,
+      "mean": 0.802
+    }
+  },
+  "end_to_end_ms": {
+    "p50": 5.836,
+    "p95": 6.599,
+    "p99": 6.922,
+    "mean": 5.831
+  },
+  "throughput_fps": 171.5
+}

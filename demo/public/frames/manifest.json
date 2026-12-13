@@ -1,0 +1,1 @@
+{"scene": "kitti_0009", "start": 220, "n_frames": 150, "fps": 10, "backend": {"preprocess": "cpp", "detector": "tensorrt+cluster-rear"}}

@@ -1,0 +1,23 @@
+{
+  "date": "2026-06-11",
+  "ground_truth": "KITTI raw tracklet annotations with persistent tracklet ids",
+  "note": "real sensor data",
+  "scenes": [
+    {
+      "scene": "kitti_0005",
+      "detector_backend": "cluster",
+      "n_frames": 154,
+      "n_gt": 686,
+      "MOTA": -1.9942,
+      "MOTP_m": 0.9682,
+      "ID_switches": 56,
+      "FP": 1757,
+      "FN": 241
+    }
+  ],
+  "overall": {
+    "MOTA": -1.9942,
+    "MOTP_m": 0.9682,
+    "ID_switches_avg": 56.0
+  }
+}

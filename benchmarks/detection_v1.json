@@ -1,0 +1,37 @@
+{
+  "date": "2026-06-11",
+  "scenes": [
+    "synth_000",
+    "synth_001"
+  ],
+  "detector_backends": {
+    "synth_000": "mock",
+    "synth_001": "mock"
+  },
+  "ground_truth": "synthetic scripted actors",
+  "metric": "BEV AP, 11-point interpolation; IoU-matched (KITTI-style) and centre-distance-matched (nuScenes-style)",
+  "note": "synthetic harness validation: mock detector = GT + noise, numbers characterise the eval harness, not a learned model",
+  "per_class": {
+    "car": {
+      "AP@IoU=0.5": 0.8182,
+      "n_gt": 1600,
+      "AP@IoU=0.7": 0.7984,
+      "AP@dist=1m": 0.8182,
+      "AP@dist=2m": 0.8182
+    },
+    "pedestrian": {
+      "AP@IoU=0.5": 0.5844,
+      "n_gt": 800,
+      "AP@IoU=0.7": 0.1463,
+      "AP@dist=1m": 0.9091,
+      "AP@dist=2m": 0.9091
+    },
+    "cyclist": {
+      "AP@IoU=0.5": 0.7532,
+      "n_gt": 200,
+      "AP@IoU=0.7": 0.3797,
+      "AP@dist=1m": 0.9091,
+      "AP@dist=2m": 0.9091
+    }
+  }
+}

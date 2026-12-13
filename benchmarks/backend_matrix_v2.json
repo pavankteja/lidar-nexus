@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-13",
+  "scene": "kitti_0009",
+  "n_frames": 447,
+  "machine": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+    "python": "3.12.6"
+  },
+  "ground_truth": "KITTI raw tracklet annotations, camera-FOV crop",
+  "note": "all three backends share preprocessing, tracking, risk and serialization; only the detection stage differs. Learned backends run with the 360 cluster rear-fill enabled, exactly as served.",
+  "backends": {
+    "cluster": {
+      "resolved_backend": "cluster",
+      "latency_ms": {
+        "detect_p50": 20.53,
+        "detect_p95": 25.837,
+        "end_to_end_p50": 34.845,
+        "throughput_fps": 28.9
+      },
+      "detection": {
+        "car": {
+          "AP@0.5": 0.1452,
+          "AP@0.7": 0.134,
+          "precision": 0.2463,
+          "recall": 0.1751,
+          "fp_per_frame": 3.2257,
+          "n_gt": 2667,
+          "n_pred": 1930
+        },
+        "pedestrian": {
+          "AP@0.5": 0.0,
+          "AP@0.7": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "fp_per_frame": 1.088,
+          "n_gt": 109,
+          "n_pred": 1613
+        },
+        "cyclist": {
+          "AP@0.5": 0.0,
+          "AP@0.7": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "fp_per_frame": 1.6907,
+          "n_gt": 0,
+          "n_pred": 1051
+        }
+      },
+      "tracking": {
+        "MOTA": -0.4272,
+        "MOTP_m": 0.6839,
+        "ID_switches": 22,
+        "FP": 1806,
+        "FN": 2134
+      }
+    },
+    "onnx": {
+      "resolved_backend": "onnx-cuda+cluster-rear",
+      "latency_ms": {
+        "detect_p50": 97.2,
+        "detect_p95": 113.84,
+        "end_to_end_p50": 111.919,
+        "throughput_fps": 8.7
+      },
+      "detection": {
+        "car": {
+          "AP@0.5": 0.3355,
+          "AP@0.7": 0.2663,
+          "precision": 0.4559,
+          "recall": 0.4863,
+          "fp_per_frame": 3.4944,
+          "n_gt": 2667,
+          "n_pred": 4090
+        },
+        "pedestrian": {
+          "AP@0.5": 0.0289,
+          "AP@0.7": 0.0067,
+          "precision": 0.0798,
+          "recall": 0.1193,
+          "fp_per_frame": 0.3386,
+          "n_gt": 109,
+          "n_pred": 892
+        },
+        "cyclist": {
+          "AP@0.5": 0.0,
+          "AP@0.7": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "fp_per_frame": 0.1129,
+          "n_gt": 0,
+          "n_pred": 317
+        }
+      },
+      "tracking": {
+        "MOTA": 0.0692,
+        "MOTP_m": 0.4713,
+        "ID_switches": 3,
+        "FP": 1438,
+        "FN": 1143
+      }
+    },
+    "tensorrt": {
+      "resolved_backend": "tensorrt+cluster-rear",
+      "latency_ms": {
+        "detect_p50": 90.93,
+        "detect_p95": 119.822,
+        "end_to_end_p50": 105.968,
+        "throughput_fps": 9.2
+      },
+      "detection": {
+        "car": {
+          "AP@0.5": 0.3357,
+          "AP@0.7": 0.2662,
+          "precision": 0.4539,
+          "recall": 0.4874,
+          "fp_per_frame": 3.5305,
+          "n_gt": 2667,
+          "n_pred": 4133
+        },
+        "pedestrian": {
+          "AP@0.5": 0.0287,
+          "AP@0.7": 0.0067,
+          "precision": 0.0798,
+          "recall": 0.1193,
+          "fp_per_frame": 0.3386,
+          "n_gt": 109,
+          "n_pred": 902
+        },
+        "cyclist": {
+          "AP@0.5": 0.0,
+          "AP@0.7": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "fp_per_frame": 0.1129,
+          "n_gt": 0,
+          "n_pred": 326
+        }
+      },
+      "tracking": {
+        "MOTA": 0.0638,
+        "MOTP_m": 0.4713,
+        "ID_switches": 3,
+        "FP": 1456,
+        "FN": 1140
+      }
+    }
+  }
+}

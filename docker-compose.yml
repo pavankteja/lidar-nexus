@@ -1,0 +1,38 @@
+services:
+  redis:
+    image: redis:7-alpine
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+
+  backend:
+    build:
+      context: .
+      dockerfile: docker/backend.Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      - NEXUS_REDIS_URL=redis://redis:6379/0
+      - NEXUS_DATA_ROOT=/data
+      - NEXUS_LIVE_SCENE=${NEXUS_LIVE_SCENE:-synth_000}
+      - NEXUS_SURROUND=${NEXUS_SURROUND:-0}
+      - NEXUS_DETECTOR=${NEXUS_DETECTOR:-auto}
+    volumes:
+      - ./data:/data
+      - ./models:/app/models
+      - ./benchmarks:/app/benchmarks
+    depends_on:
+      redis:
+        condition: service_healthy
+
+  frontend:
+    build:
+      context: .
+      dockerfile: docker/frontend.Dockerfile
+    ports:
+      - "5173:80"
+    depends_on:
+      backend:
+        condition: service_healthy

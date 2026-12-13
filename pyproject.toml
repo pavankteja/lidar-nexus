@@ -1,0 +1,61 @@
+[project]
+name = "lidar-nexus"
+version = "1.0.0"
+description = "Real-time LiDAR perception: detection, tracking, forecasting and collision risk"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "fastapi>=0.110",
+    "uvicorn[standard]>=0.29",
+]
+
+[project.optional-dependencies]
+gpu = [
+    "torch>=2.2",
+    "onnx>=1.15",
+    "onnxruntime-gpu>=1.20",
+    "nvidia-cuda-runtime-cu12",
+    "nvidia-cublas-cu12",
+    "nvidia-cufft-cu12",
+    "nvidia-curand-cu12",
+    "nvidia-cudnn-cu12>=9,<10",
+]
+tensorrt = [
+    "tensorrt>=10",
+    "cuda-python>=12.8",
+    "onnx>=1.15",
+    "onnxconverter-common>=1.14",
+]
+cpu-inference = [
+    "onnxruntime>=1.17",
+]
+redis = [
+    "redis>=5.0",
+]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.4",
+    "mypy>=1.9",
+    "websockets>=12.0",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N", "UP", "B"]
+ignore = ["E741"]
+
+[tool.ruff.lint.per-file-ignores]
+"pipeline/tracker.py" = ["N806"]
+"eval/tracking_eval.py" = ["N806"]
+"scripts/export_pointpillars.py" = ["N806"]
+
+[tool.mypy]
+python_version = "3.10"
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
